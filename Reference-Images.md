@@ -5,3 +5,4 @@
 
 
 <img width="1030" height="640" alt="image" src="https://github.com/user-attachments/assets/9614c99b-31e9-4b3e-b9c6-8b51bd821f66" />
+<img width="412" height="553" alt="Corces_atac_seq_diagram" src="https://github.com/user-attachments/assets/d35feda9-d700-41e3-a3a1-c542e9e3411f" />
