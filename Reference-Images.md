@@ -7,3 +7,6 @@
 <img width="1030" height="640" alt="image" src="https://github.com/user-attachments/assets/9614c99b-31e9-4b3e-b9c6-8b51bd821f66" />
 <img width="412" height="553" alt="Corces_atac_seq_diagram" src="https://github.com/user-attachments/assets/d35feda9-d700-41e3-a3a1-c542e9e3411f" />
 <img width="2560" height="1707" alt="Hematopoiesis_simple svg" src="https://github.com/user-attachments/assets/ccb67146-5c88-4168-be81-769a55e6b844" />
+
+<img width="1286" height="711" alt="hba_plot" src="https://github.com/user-attachments/assets/146c89c8-da31-41c2-a56c-903ef3de0f28" />
+
