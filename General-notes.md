@@ -14,3 +14,5 @@ Run genomic SEM/ MIXER, CASE/CASE GWAS to see what they have in common with ME/C
 ## Contrast GWAS
 
 Use genomic SEM to postulate a common factor underlying a number of related traits.  See what loads onto common factor and what loads onto idiosyncratic components
+
+Try mtCOJO to generate conditional summary statistics.  Can feed these into MAGMA.
