@@ -10,3 +10,4 @@
 
 <img width="1286" height="711" alt="hba_plot" src="https://github.com/user-attachments/assets/146c89c8-da31-41c2-a56c-903ef3de0f28" />
 <img width="523" height="907" alt="image" src="https://github.com/user-attachments/assets/6413f4b1-5c2b-4adb-ad2f-43ac3c94ac1e" />
+<img width="533" height="900" alt="image" src="https://github.com/user-attachments/assets/0d3e4597-7e60-49e2-be07-bc01442fc3d2" />
