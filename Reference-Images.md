@@ -9,4 +9,4 @@
 <img width="2560" height="1707" alt="Hematopoiesis_simple svg" src="https://github.com/user-attachments/assets/ccb67146-5c88-4168-be81-769a55e6b844" />
 
 <img width="1286" height="711" alt="hba_plot" src="https://github.com/user-attachments/assets/146c89c8-da31-41c2-a56c-903ef3de0f28" />
-
+<img width="523" height="907" alt="image" src="https://github.com/user-attachments/assets/6413f4b1-5c2b-4adb-ad2f-43ac3c94ac1e" />
