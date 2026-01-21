@@ -14,3 +14,9 @@
 
 
 <img width="1158" height="493" alt="image" src="https://github.com/user-attachments/assets/afcab2e5-b9d0-423f-a43b-0b4f47b172e4" />
+
+
+<img width="1602" height="847" alt="omnigenic-model-diagram" src="https://github.com/user-attachments/assets/438f4949-c1de-4982-aae9-c12a9ab173ee" />
+
+
+
