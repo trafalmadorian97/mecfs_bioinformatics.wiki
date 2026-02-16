@@ -8,3 +8,4 @@
 <img width="1022" height="786" alt="chr_15" src="https://github.com/user-attachments/assets/7bf7e006-ca54-4c5f-9919-370b94319d9c" />
 
 
+<img width="1092" height="815" alt="chr6_b" src="https://github.com/user-attachments/assets/7f8706da-8654-44e7-b4da-798ab5b5a977" />
