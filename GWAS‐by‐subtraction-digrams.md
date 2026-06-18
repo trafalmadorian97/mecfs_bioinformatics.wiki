@@ -1,1 +1,2 @@
-<img width="428" height="253" alt="gwas-by-subtraction-diagram-1" src="https://github.com/user-attachments/assets/fd778152-1632-4ec4-94eb-6cea1a75a4eb" />
+<img width="1280" height="720" alt="gwas-by-subtraction-diagramA2" src="https://github.com/user-attachments/assets/7c084d7b-bb4f-4eac-b118-7d993b5a8e7a" />
+<img width="1280" height="720" alt="gwas-by-subtraction-diagramB2" src="https://github.com/user-attachments/assets/a552ee13-08bb-41dd-b7d0-781e4088740b" />
